@@ -1,5 +1,5 @@
 # Tugas 4 JOIN
-Dibawah ini merupakan langkah pengerjaan praktikum serta hasil screenshot pengerjaan Praktikum Modul 8 saya mengenai DML
+Dibawah ini merupakan langkah pengerjaan praktikum serta hasil screenshot pengerjaan Praktikum Modul 8 saya mengenai JOIN
 
 ## Langkah Pengerjaan
 1. Penggunaan Create database sampel_university dan use sampel_university Perintah create database sampel_university; digunakan untuk membuat database baru dengan nama "sampel_university". Database ini akan menjadi ruang kerja untuk tabel-tabel yang akan dibuat selanjutnya. Perintah use sampel_university; digunakan untuk memilih database "sampel_university" agar dapat digunakan `create database sampel_university; use sampel_university;`
